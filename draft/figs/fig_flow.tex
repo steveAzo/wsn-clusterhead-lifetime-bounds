@@ -1,0 +1,26 @@
+\documentclass[tikz,border=1pt]{standalone}
+\usepackage[T1]{fontenc}
+\usepackage{tgheros}\renewcommand{\familydefault}{\sfdefault}
+\usetikzlibrary{arrows.meta}
+\tikzset{
+  bx/.style={draw=black, line width=1pt, fill=white, align=center, inner xsep=5pt, inner ysep=5pt, font=\fontsize{9}{11.5}\selectfont},
+  ar/.style={-{Triangle[length=6pt,width=5.5pt]}, line width=1.1pt},
+}
+\newcommand{\n}[1]{\makebox[1.1em][r]{#1}\hspace{0.5em}}
+\begin{document}\hyphenpenalty=10000 \exhyphenpenalty=10000 \sloppy
+\begin{tikzpicture}[x=1cm,y=1cm]
+\node[bx, text width=5.2cm] (a) at (0,0) {\textbf{655 articles with full text}\\Europe PMC query, 2021--2026,\\open access};
+\node[bx, text width=5.2cm] (b) at (0,-2.6) {\textbf{80 articles screened}\\first 80 after shuffling\\with seed 2026};
+\node[bx, text width=5.2cm] (c) at (0,-5.2) {\textbf{33 CH papers coded}\\28 state an energy model\\22 state the sink position};
+\node[bx, text width=6.6cm, align=left, anchor=west] (x) at (3.7,-2.6) {\textbf{47 articles excluded}\\[2pt]
+  \n{11}surveys or reviews\\
+  \n{8}security, intrusion, or jamming schemes\\
+  \n{11}application, machine-learning, or\\\n{}computing systems\\
+  \n{6}other network types\\
+  \n{7}routing, scheduling, or synchronisation\\\n{}schemes without CH selection\\
+  \n{4}borderline, coded for a sensitivity check};
+\draw[ar] (a) -- (b);
+\draw[ar] (b) -- (c);
+\draw[ar] (b.east) -- (b.east -| x.west);
+\end{tikzpicture}
+\end{document}

@@ -8,7 +8,7 @@ so they can be matched after renumbering.
 
 | Figure (label) | Content | Result file(s) | Script |
 |---|---|---|---|
-| Audit screening flow (`fig:flow`) | 655 -> 80 -> 33 articles, exclusion reasons | `papers/audit/sample80.csv` | counts typed from the file (column `included`, `screening_note`) |
+| Audit screening flow (`fig:flow`) | 655 -> 80 -> 33 articles, exclusion reasons | `papers/audit/sample80.csv` | `draft/figs/fig_flow.tex`; counts typed from the file (column `included`, `screening_note`) |
 | Deployment (`fig:deployment`) | Layout 0, three sink positions, CC2420 range | none (layout seed 100) | `src/paper/make_figures.py` (`fig_deployment`) |
 | Convergence (`fig:cg`) | LB_LP and UB during column generation | `results/fig_data/cg.json` | `src/paper/fig_data.py cg`, then `make_figures.py` (`fig_cg`) |
 | Audit summary (`fig:audit`) | Shares with Wilson intervals; sink positions | `papers/audit/coding.csv` | `make_figures.py` (`fig_audit`) |
@@ -37,6 +37,7 @@ so they can be matched after renumbering.
 | Sleep and idle energy (`tab:sleep`) | E11 | `results/e11_listening.txt`, `results/e8_v2.txt` | `src/paper/e11_table.py` (prints the rows) |
 | Control-frame accounting (`tab:adv`) | E13, per-CH variant, layouts 0-2 | `results/e13_adv.txt` | `src/paper/e13_tables.py` |
 | Node density (`tab:density`) | E13, 50 and 200 nodes, layouts 0-1 | `results/e13_density.txt` | `src/paper/e13_tables.py` |
+| Path-loss exponent (`tab:pathloss`) | E16 part B, layouts 0-2 | `results/e16_B.txt`, `results/e13_main.txt` | `src/paper/e16_table.py` |
 
 ## Numbers in the text without a table
 
@@ -44,6 +45,7 @@ so they can be matched after renumbering.
 |---|---|---|
 | Bound gaps over the 220 cases (LB_LP/UB, ILB/LB_LP, ILB/UB) and pricing calls solved to optimality | `results/e13_main.txt` | `src/paper/e13_tables.py` (prints them) |
 | nRF52840 with the unscaled version 2.0 currents (regime map) | `results/e14b_nrf_v2.txt`, `results/e13_main.txt` | `src/paper/e15_nrf_v2.py` |
+| PSO-C with 30 particles; converged and unconverged path-loss cases | `results/e16_A.txt`, `results/e16_B.txt`, `results/e13_main.txt` | `src/paper/e16_table.py` (prints them) |
 | Re-plan time per plan (median 8 s) | run logs (not published, machine-specific) | stderr of `src/scoping/e10_lp_protocol.py` |
 
 ## How the result files were produced
@@ -53,6 +55,7 @@ so they can be matched after renumbering.
 | `results/e8_v2.txt`, `e8_v2_verify.txt`, `e10_lp_protocol.txt`, `e11_listening.txt`, `e12_baselines.txt`, `e13_*.txt` | `src/scoping/run_all.py heavy` and `run_all.py light` (resumable orchestrator; each job line is listed in the script) |
 | `results/e14_replan.txt`, `results/e14b_nrf_v2.txt` | `src/scoping/run_e14.py` |
 | `results/e15_breakdown.txt` | `src/paper/e15_breakdown.py nRF52840v3 edge 3` |
+| `results/e16_A.txt`, `results/e16_B.txt` | `src/scoping/run_e16.py A` and `B` (resumable; design and reading rules in `docs/E16_PROTOCOL.md`) |
 | `results/fig_data/*.json` | `src/paper/fig_data.py` |
 
 ## Hypotheses

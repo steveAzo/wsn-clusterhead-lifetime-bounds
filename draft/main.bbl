@@ -1,4 +1,4 @@
-\begin{thebibliography}{36}
+\begin{thebibliography}{40}
 \expandafter\ifx\csname natexlab\endcsname\relax\def\natexlab#1{#1}\fi
 \providecommand{\url}[1]{\texttt{#1}}
 \providecommand{\href}[2]{#2}
@@ -11,6 +11,28 @@
 \providecommand{\Pubmed}[1]{\href{pmid:#1}{\path{#1}}}
 \providecommand{\bibinfo}[2]{#2}
 \ifx\xfnm\relax \def\xfnm[#1]{\unskip,\space#1}\fi
+%Type = Article
+\bibitem[{Adu-Manu et~al.(2020)Adu-Manu, Katsriku, Abdulai and
+  Engmann}]{AduManu_Smart_River_WCMC_2020}
+\bibinfo{author}{Adu-Manu, K.S.}, \bibinfo{author}{Katsriku, F.A.},
+  \bibinfo{author}{Abdulai, J.D.}, \bibinfo{author}{Engmann, F.},
+  \bibinfo{year}{2020}.
+\newblock \bibinfo{title}{Smart river monitoring using wireless sensor
+  networks}.
+\newblock \bibinfo{journal}{Wireless Communications and Mobile Computing}
+  \bibinfo{volume}{2020}, \bibinfo{pages}{1--19}.
+\newblock \DOIprefix\doi{10.1155/2020/8897126}.
+%Type = Article
+\bibitem[{Adu-Manu et~al.(2017)Adu-Manu, Tapparello, Heinzelman, Katsriku and
+  Abdulai}]{AduManu_Water_Quality_TOSN_2017}
+\bibinfo{author}{Adu-Manu, K.S.}, \bibinfo{author}{Tapparello, C.},
+  \bibinfo{author}{Heinzelman, W.}, \bibinfo{author}{Katsriku, F.A.},
+  \bibinfo{author}{Abdulai, J.D.}, \bibinfo{year}{2017}.
+\newblock \bibinfo{title}{Water quality monitoring using wireless sensor
+  networks: Current trends and future research directions}.
+\newblock \bibinfo{journal}{ACM Transactions on Sensor Networks}
+  \bibinfo{volume}{13}, \bibinfo{pages}{1--41}.
+\newblock \DOIprefix\doi{10.1145/3005719}.
 %Type = Inproceedings
 \bibitem[{Bhardwaj and
   Chandrakasan(2002)}]{Bhardwaj_Bounding_Lifetime_INFOCOM_2002}
@@ -90,6 +112,17 @@
 \newblock \bibinfo{journal}{Journal of Network and Computer Applications}
   \bibinfo{volume}{52}, \bibinfo{pages}{116--128}.
 \newblock \DOIprefix\doi{10.1016/j.jnca.2015.02.004}.
+%Type = Article
+\bibitem[{Engmann et~al.(2018)Engmann, Katsriku, Abdulai, Adu-Manu and
+  Banaseka}]{Engmann_Prolonging_Lifetime_WCMC_2018}
+\bibinfo{author}{Engmann, F.}, \bibinfo{author}{Katsriku, F.A.},
+  \bibinfo{author}{Abdulai, J.D.}, \bibinfo{author}{Adu-Manu, K.S.},
+  \bibinfo{author}{Banaseka, F.K.}, \bibinfo{year}{2018}.
+\newblock \bibinfo{title}{Prolonging the lifetime of wireless sensor networks:
+  A review of current techniques}.
+\newblock \bibinfo{journal}{Wireless Communications and Mobile Computing}
+  \bibinfo{volume}{2018}, \bibinfo{pages}{8035065}.
+\newblock \DOIprefix\doi{10.1155/2018/8035065}.
 %Type = Misc
 \bibitem[{{Europe PMC Consortium}(2026)}]{EuropePMC_API}
 \bibinfo{author}{{Europe PMC Consortium}}, \bibinfo{year}{2026}.
@@ -228,6 +261,15 @@
 \newblock \bibinfo{journal}{IEEE Access} \bibinfo{volume}{9},
   \bibinfo{pages}{92688--92705}.
 \newblock \DOIprefix\doi{10.1109/access.2021.3092509}.
+%Type = Article
+\bibitem[{Mirjalili et~al.(2014)Mirjalili, Mirjalili and
+  Lewis}]{Mirjalili_GWO_2014}
+\bibinfo{author}{Mirjalili, S.}, \bibinfo{author}{Mirjalili, S.M.},
+  \bibinfo{author}{Lewis, A.}, \bibinfo{year}{2014}.
+\newblock \bibinfo{title}{Grey wolf optimizer}.
+\newblock \bibinfo{journal}{Advances in Engineering Software}
+  \bibinfo{volume}{69}, \bibinfo{pages}{46--61}.
+\newblock \DOIprefix\doi{10.1016/j.advengsoft.2013.12.007}.
 %Type = Misc
 \bibitem[{{Nordic Semiconductor}(2021)}]{nRF52840_brief}
 \bibinfo{author}{{Nordic Semiconductor}}, \bibinfo{year}{2021}.

@@ -1,0 +1,54 @@
+R16 CC1101-868 far seed 0 parts 20 eta 2.4: rmax=1079.8 DIRECT=96 LEACH=21 KMRE=46 PSOC=38 t=7s
+R16 CC1101-868 edge seed 0 parts 20 eta 2.4: rmax=1079.8 DIRECT=104 LEACH=21 KMRE=49 PSOC=41 t=6s
+R16 CC1101-868 centre seed 0 parts 20 eta 2.4: rmax=1079.8 DIRECT=104 LEACH=21 KMRE=46 PSOC=41 t=6s
+R16 CC2420 far seed 0 parts 20 eta 2.4: rmax=75.0 DIRECT=0 LEACH=0 KMRE=0 PSOC=0 LP=unreachable t=0s
+R16 CC2420 edge seed 0 parts 20 eta 2.4: rmax=75.0 DIRECT=50 LEACH=94 KMRE=296 PSOC=319 LB=521.4 UB=530.7 ILB=516 ncols=661 pricing=555/0nonopt t=624s
+R16 CC2420 centre seed 0 parts 20 eta 2.4: rmax=75.0 DIRECT=599 LEACH=136 KMRE=318 PSOC=330 LB=682.8 UB=696.9 ILB=681 ncols=1101 pricing=818/0nonopt t=727s
+R16 nRF52840v3 far seed 0 parts 20 eta 2.4: rmax=261.0 DIRECT=636 LEACH=655 KMRE=904 PSOC=968 LB=1248.6 UB=1273.6 ILB=1244 ncols=856 pricing=708/0nonopt t=722s
+R16 nRF52840v3 edge seed 0 parts 20 eta 2.4: rmax=261.0 DIRECT=1628 LEACH=1298 KMRE=917 PSOC=975 LB=1810.0 UB=1844.1 ILB=1807 ncols=661 pricing=362/0nonopt t=576s
+R16 nRF52840v3 centre seed 0 parts 20 eta 2.4: rmax=261.0 DIRECT=1861 LEACH=1627 KMRE=920 PSOC=987 LB=2112.1 UB=2153.6 ILB=2111 ncols=476 pricing=177/0nonopt t=458s
+R16 CC1101-868 far seed 0 parts 20 eta 3.0: rmax=267.1 DIRECT=81 LEACH=21 KMRE=45 PSOC=36 t=6s
+R16 CC1101-868 edge seed 0 parts 20 eta 3.0: rmax=267.1 DIRECT=96 LEACH=21 KMRE=44 PSOC=41 t=6s
+R16 CC1101-868 centre seed 0 parts 20 eta 3.0: rmax=267.1 DIRECT=96 LEACH=21 KMRE=44 PSOC=35 t=7s
+R16 CC2420 far seed 0 parts 20 eta 3.0: rmax=31.6 DIRECT=0 LEACH=0 KMRE=0 PSOC=0 LP=unreachable t=0s
+R16 CC2420 edge seed 0 parts 20 eta 3.0: rmax=31.6 DIRECT=15 LEACH=30 KMRE=40 PSOC=76 LB=239.8 UB=244.6 ILB=237 ncols=394 pricing=95/0nonopt t=1103s
+R16 CC2420 centre seed 0 parts 20 eta 3.0: rmax=31.6 DIRECT=34 LEACH=59 KMRE=84 PSOC=151 LB=358.7 UB=394.2 ILB=354 ncols=1101 pricing=910/0nonopt t=624s
+R16 nRF52840v3 far seed 0 parts 20 eta 3.0: rmax=85.8 DIRECT=12 LEACH=50 KMRE=245 PSOC=187 LB=707.6 UB=720.5 ILB=695 ncols=475 pricing=189/0nonopt t=4727s
+R16 nRF52840v3 edge seed 0 parts 20 eta 3.0: rmax=85.8 DIRECT=253 LEACH=302 KMRE=871 PSOC=902 LB=1099.3 UB=1121.2 ILB=1095 ncols=747 pricing=590/0nonopt t=593s
+R16 nRF52840v3 centre seed 0 parts 20 eta 3.0: rmax=85.8 DIRECT=636 LEACH=635 KMRE=879 PSOC=920 LB=1330.0 UB=1355.8 ILB=1327 ncols=941 pricing=758/0nonopt t=572s
+R16 CC1101-868 far seed 1 parts 20 eta 2.4: rmax=1079.8 DIRECT=96 LEACH=16 KMRE=46 PSOC=44 t=4s
+R16 CC1101-868 edge seed 1 parts 20 eta 2.4: rmax=1079.8 DIRECT=104 LEACH=16 KMRE=42 PSOC=43 t=4s
+R16 CC1101-868 centre seed 1 parts 20 eta 2.4: rmax=1079.8 DIRECT=104 LEACH=16 KMRE=46 PSOC=46 t=4s
+R16 CC2420 far seed 1 parts 20 eta 2.4: rmax=75.0 DIRECT=0 LEACH=0 KMRE=0 PSOC=0 LP=unreachable t=0s
+R16 CC2420 edge seed 1 parts 20 eta 2.4: rmax=75.0 DIRECT=48 LEACH=95 KMRE=320 PSOC=329 LB=508.1 UB=517.8 ILB=503 ncols=670 pricing=591/0nonopt t=479s
+R16 CC2420 centre seed 1 parts 20 eta 2.4: rmax=75.0 DIRECT=632 LEACH=219 KMRE=321 PSOC=335 LB=674.2 UB=779.5 ILB=672 ncols=1101 pricing=825/0nonopt t=575s
+R16 nRF52840v3 far seed 1 parts 20 eta 2.4: rmax=261.0 DIRECT=1121 LEACH=955 KMRE=921 PSOC=967 LB=1255.6 UB=1314.2 ILB=1248 ncols=1101 pricing=835/0nonopt t=812s
+R16 nRF52840v3 edge seed 1 parts 20 eta 2.4: rmax=261.0 DIRECT=1628 LEACH=1394 KMRE=932 PSOC=978 LB=1751.3 UB=2026.6 ILB=1745 ncols=1101 pricing=836/0nonopt t=839s
+R16 nRF52840v3 centre seed 1 parts 20 eta 2.4: rmax=261.0 DIRECT=1861 LEACH=1399 KMRE=935 PSOC=984 LB=2100.8 UB=2138.9 ILB=2099 ncols=514 pricing=215/0nonopt t=528s
+R16 CC1101-868 far seed 1 parts 20 eta 3.0: rmax=267.1 DIRECT=81 LEACH=16 KMRE=39 PSOC=44 t=6s
+R16 CC1101-868 edge seed 1 parts 20 eta 3.0: rmax=267.1 DIRECT=96 LEACH=16 KMRE=40 PSOC=41 t=6s
+R16 CC1101-868 centre seed 1 parts 20 eta 3.0: rmax=267.1 DIRECT=96 LEACH=16 KMRE=41 PSOC=44 t=7s
+R16 CC2420 far seed 1 parts 20 eta 3.0: rmax=31.6 DIRECT=0 LEACH=0 KMRE=0 PSOC=0 LP=unreachable t=0s
+R16 CC2420 edge seed 1 parts 20 eta 3.0: rmax=31.6 DIRECT=18 LEACH=30 KMRE=61 PSOC=99 LB=285.8 UB=291.5 ILB=281 ncols=720 pricing=460/0nonopt t=2308s
+R16 CC2420 centre seed 1 parts 20 eta 3.0: rmax=31.6 DIRECT=39 LEACH=63 KMRE=161 PSOC=191 LB=362.3 UB=382.8 ILB=357 ncols=1101 pricing=1042/0nonopt t=521s
+R16 nRF52840v3 far seed 1 parts 20 eta 3.0: rmax=85.8 DIRECT=9 LEACH=45 KMRE=175 PSOC=173 LB=692.3 UB=705.9 ILB=681 ncols=454 pricing=169/0nonopt t=1312s
+R16 nRF52840v3 edge seed 1 parts 20 eta 3.0: rmax=85.8 DIRECT=93 LEACH=151 KMRE=855 PSOC=894 LB=1068.3 UB=1087.0 ILB=1063 ncols=833 pricing=720/0nonopt t=712s
+R16 nRF52840v3 centre seed 1 parts 20 eta 3.0: rmax=85.8 DIRECT=636 LEACH=630 KMRE=878 PSOC=917 LB=1358.5 UB=1384.1 ILB=1356 ncols=888 pricing=699/0nonopt t=543s
+R16 CC1101-868 far seed 2 parts 20 eta 2.4: rmax=1079.8 DIRECT=96 LEACH=24 KMRE=45 PSOC=42 t=6s
+R16 CC1101-868 edge seed 2 parts 20 eta 2.4: rmax=1079.8 DIRECT=104 LEACH=24 KMRE=46 PSOC=42 t=4s
+R16 CC1101-868 centre seed 2 parts 20 eta 2.4: rmax=1079.8 DIRECT=104 LEACH=24 KMRE=45 PSOC=46 t=4s
+R16 CC2420 far seed 2 parts 20 eta 2.4: rmax=75.0 DIRECT=0 LEACH=0 KMRE=0 PSOC=0 LP=unreachable t=0s
+R16 CC2420 edge seed 2 parts 20 eta 2.4: rmax=75.0 DIRECT=39 LEACH=76 KMRE=301 PSOC=324 LB=482.0 UB=491.1 ILB=476 ncols=632 pricing=535/0nonopt t=504s
+R16 CC2420 centre seed 2 parts 20 eta 2.4: rmax=75.0 DIRECT=632 LEACH=156 KMRE=302 PSOC=337 LB=677.0 UB=794.1 ILB=675 ncols=1101 pricing=809/0nonopt t=649s
+R16 nRF52840v3 far seed 2 parts 20 eta 2.4: rmax=261.0 DIRECT=1121 LEACH=980 KMRE=852 PSOC=967 LB=1227.5 UB=1251.9 ILB=1223 ncols=783 pricing=669/0nonopt t=662s
+R16 nRF52840v3 edge seed 2 parts 20 eta 2.4: rmax=261.0 DIRECT=1628 LEACH=1387 KMRE=881 PSOC=979 LB=1734.5 UB=1991.0 ILB=1730 ncols=1101 pricing=820/0nonopt t=682s
+R16 nRF52840v3 centre seed 2 parts 20 eta 2.4: rmax=261.0 DIRECT=1861 LEACH=1387 KMRE=882 PSOC=986 LB=2108.2 UB=2150.4 ILB=2107 ncols=503 pricing=204/0nonopt t=430s
+R16 CC1101-868 far seed 2 parts 20 eta 3.0: rmax=267.1 DIRECT=81 LEACH=24 KMRE=42 PSOC=42 t=5s
+R16 CC1101-868 edge seed 2 parts 20 eta 3.0: rmax=267.1 DIRECT=96 LEACH=24 KMRE=45 PSOC=42 t=5s
+R16 CC1101-868 centre seed 2 parts 20 eta 3.0: rmax=267.1 DIRECT=96 LEACH=24 KMRE=43 PSOC=38 t=4s
+R16 CC2420 far seed 2 parts 20 eta 3.0: rmax=31.6 DIRECT=0 LEACH=0 KMRE=0 PSOC=0 LP=unreachable t=0s
+R16 CC2420 edge seed 2 parts 20 eta 3.0: rmax=31.6 DIRECT=11 LEACH=26 KMRE=48 PSOC=87 LB=263.4 UB=268.1 ILB=259 ncols=487 pricing=193/0nonopt t=1127s
+R16 CC2420 centre seed 2 parts 20 eta 3.0: rmax=31.6 DIRECT=37 LEACH=56 KMRE=144 PSOC=141 LB=357.6 UB=364.4 ILB=353 ncols=1066 pricing=879/0nonopt t=506s
+R16 nRF52840v3 far seed 2 parts 20 eta 3.0: rmax=85.8 DIRECT=10 LEACH=45 KMRE=189 PSOC=185 LB=618.2 UB=628.8 ILB=612 ncols=395 pricing=96/0nonopt t=4463s
+R16 nRF52840v3 edge seed 2 parts 20 eta 3.0: rmax=85.8 DIRECT=150 LEACH=200 KMRE=830 PSOC=897 LB=1049.4 UB=1069.7 ILB=1043 ncols=651 pricing=544/0nonopt t=698s
+R16 nRF52840v3 centre seed 2 parts 20 eta 3.0: rmax=85.8 DIRECT=636 LEACH=663 KMRE=834 PSOC=923 LB=1401.2 UB=1428.1 ILB=1399 ncols=654 pricing=355/0nonopt t=529s

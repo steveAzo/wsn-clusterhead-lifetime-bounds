@@ -23,7 +23,7 @@ FIG = "draft/figs"
 os.makedirs(FIG, exist_ok=True)
 
 C = {"DIRECT": "#2a78d6", "LEACH": "#eb6834", "KMRE": "#1baf7a", "PSOC": "#eda100", "LP": "#e87ba4"}
-LBL = {"DIRECT": "DIRECT", "LEACH": "LEACH", "KMRE": "KMRE", "PSOC": "PSO-C", "LP": "LP schedule"}
+LBL = {"DIRECT": "DIRECT", "LEACH": "LEACH", "KMRE": "KMRE", "PSOC": "PSO-C", "LP": "Bound schedule"}
 LS = {"DIRECT": "-", "LEACH": "--", "KMRE": "-.", "PSOC": ":", "LP": "-"}
 MK = {"DIRECT": "o", "LEACH": "s", "KMRE": "^", "PSOC": "D", "LP": "v"}
 HATCH = {"DIRECT": "", "LEACH": "", "KMRE": "", "PSOC": "", "LP": "////"}
@@ -186,7 +186,7 @@ def fig_alive():
                     bbox={"boxstyle": "square,pad=0.15", "fc": "white", "ec": "none"})
         if k in lp:
             ax.plot([lp[k]], [99.5], marker=MK["LP"], ms=7, color=C["LP"], mec=INK, mew=0.6, ls="none",
-                    label="LP schedule (FND)")
+                    label="Bound schedule (FND)")
         ax.set_xlim(0, max(xmax, e8[k][1]) * 1.06); ax.set_ylim(0, 104)
         ax.set_xlabel("Round"); ax.set_title(title, loc="left", color=INK)
     axs[0].set_ylabel("Alive and connected nodes")

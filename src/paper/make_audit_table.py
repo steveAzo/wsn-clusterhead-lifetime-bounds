@@ -10,8 +10,7 @@ sink = {"centre": "centre/inside", "edge": "edge", "outside": "outside", "unstat
 out = [
     "\\begin{table}[ht]",
     "\\centering",
-    "\\caption{Coded cluster-head papers (Europe PMC identifiers). DS: datasheet radio in the simulation; Bound: comparison"
-    " with an optimum or bound; Idle: idle listening modelled; Direct: direct transmission as a baseline.}",
+    "\\caption{Audited cluster-head papers}",
     "\\label{tab:coding}",
     "\\scriptsize",
     "\\begin{tabular}{llllllll}",

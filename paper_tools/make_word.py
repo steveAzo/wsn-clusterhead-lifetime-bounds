@@ -7,7 +7,7 @@ Layout the Word writer cannot express is passed to src/paper/fix_word.py as @@..
   unnumbered headings); @@TAB:<n>@@ / @@FIG:<n>:<width fraction>@@ at the start of captions; @@NOIND@@ on text
   that continues a paragraph after a display equation. Display equation k gets number k (checked against main.aux).
 Paper 5 copy (adapted from Paper4/paper_tools/make_word.py): tables come from \tabinput{tab_*} and \input{tab_*};
-the screening-flow box figure (fig:flow) is replaced by figs/fig_flow.png (cropped from main.pdf by build_word.sh).
+the screening-flow figure (fig:flow) is figs/fig_flow.tex, handled like every other figure.
 Usage (from Paper5/draft): python -I ../paper_tools/make_word.py . word_main.tex
 """
 import json
@@ -21,10 +21,6 @@ s = s.replace(r"\makeatletter\g@addto@macro{\UrlBreaks}{\UrlOrds}\makeatother", 
 s = s.replace("\\clearpage\n", "")
 s = re.sub(r"\\input\{(sec_[a-z]+)\}", lambda m: open(f"{d}/{m.group(1)}.tex", encoding="utf-8").read(), s)
 s = re.sub(r"\\(?:tab)?input\{(tab_[a-z_0-9]+)\}", lambda m: open(f"{d}/{m.group(1)}.tex", encoding="utf-8").read(), s)
-# the screening-flow figure is drawn with boxes in LaTeX; Word gets a picture of it
-s, nflow = re.subn(r"\\small\s*\{\\centering\s*\\fbox.*?\n\}\s*(\\caption\{Screening flow)",
-                   lambda m: "\\includegraphics[width=0.8\\textwidth]{figs/fig_flow.png}\n" + m.group(1), s, flags=re.S)
-assert nflow == 1, "screening-flow figure not found"
 # pandoc drops tables wrapped in \resizebox; Word sizes the table itself
 s, nres = re.subn(r"\\resizebox\{[^{}]*\}\{!\}\{%?\s*(\\begin\{tabular\}.*?\\end\{tabular\})\}", r"\1", s, flags=re.S)
 assert r"\resizebox" not in s, "a resized table was not unwrapped"

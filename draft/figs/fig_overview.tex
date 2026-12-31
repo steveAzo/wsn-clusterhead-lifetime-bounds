@@ -1,0 +1,22 @@
+\documentclass[tikz,border=1pt]{standalone}
+\usepackage[T1]{fontenc}
+\usepackage{tgheros}\renewcommand{\familydefault}{\sfdefault}
+\usetikzlibrary{arrows.meta,calc}
+\tikzset{
+  bx/.style={draw=black, line width=0.5pt, fill=white, align=left, inner xsep=4pt, inner ysep=3.5pt, anchor=north west, font=\fontsize{7.5}{9}\selectfont},
+  ar/.style={-{Triangle[length=3.8pt,width=3.2pt]}, line width=0.5pt},
+}
+\begin{document}\hyphenpenalty=10000 \exhyphenpenalty=10000 \sloppy
+\begin{tikzpicture}[x=1cm,y=1cm]
+\node[bx, text width=13.3cm] (a) at (0,0) {\textbf{Step 1. Audit (RQ1)}\\80 articles drawn at random, of which 33 are cluster-head papers; coded for radio model, sink position, baselines, and comparison with a bound};
+\node[bx, text width=13.3cm] (b) at (0,-1.55) {\textbf{Step 2. Settings}\\Four radio models (first-order, CC2420, nRF52840, CC1101) and three sink positions (far, edge, centre), each on the same 20 layouts of 100 nodes};
+\node[bx, text width=6.2cm, minimum height=1.62cm] (c) at (0,-3.1) {\textbf{Step 3. Simulated protocols}\\DIRECT, LEACH, KMRE, and PSO-C on all layouts; tuned PSO-C, GWO, and MMAX on three layouts\\Result: rounds to first node death};
+\node[bx, text width=6.2cm, minimum height=1.62cm] (d) at (7.1,-3.1) {\textbf{Step 4. Lifetime bounds}\\Column generation on the same layouts and with the same energy costs\\Result: upper bound, and a whole-round schedule that nearly reaches it};
+\node[bx, text width=6.2cm, minimum height=1.25cm] (e) at (0,-5.35) {\textbf{Step 5. Size and cause of the gap (RQ2, RQ3)}\\Protocol lifetime divided by the upper bound};
+\node[bx, text width=6.2cm, minimum height=1.25cm] (f) at (7.1,-5.35) {\textbf{Step 6. Bound schedule as a protocol (RQ4)}\\Re-planned every 50 rounds, with exact and with faulty energy reports};
+\draw[ar] (a.south) -- (a.south |- b.north);
+\draw[ar] (c.north |- b.south) -- (c.north); \draw[ar] (d.north |- b.south) -- (d.north);
+\draw[ar] (c.south) -- (c.south |- e.north); \draw[ar] (d.south) -- (d.south |- f.north);
+\draw[ar] ($(d.south west)+(0.9,0)$) -- ++(0,-0.3) -| ($(e.north east)+(-0.9,0)$);
+\end{tikzpicture}
+\end{document}

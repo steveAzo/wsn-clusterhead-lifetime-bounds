@@ -56,6 +56,7 @@ The study measures how far cluster-head (CH) selection protocols are from the be
 | `results/e14b_nrf_v2.txt` | nRF52840 with the unscaled version 2.0 currents, layouts 0-2 |
 | `results/e11_listening.txt` | Sleep energy at reporting intervals of 10, 60, and 300 s |
 | `results/e12_baselines.txt` | Tuned PSO-C and GWO, and MMAX |
+| `results/e16_A.txt`, `e16_B.txt` | PSO-C with 30 particles; path-loss exponents 2.4 and 3.0, layouts 0-2 |
 | `results/e15_breakdown.txt` | Energy per round by component, DIRECT against PSO-C, nRF52840 edge sink |
 | `results/fig_data/` | Traces behind the alive-node, residual-energy, and convergence figures |
 

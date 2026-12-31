@@ -6,44 +6,44 @@ The style file: elsarticle-harv.bst
 Reallocating 'name_of_file' (item size: 1) to 5 items.
 Database file #1: refs.bib
 Reallocating 'singl_function' (item size: 4) to 100 items.
-You've used 36 entries,
+You've used 40 entries,
             2990 wiz_defined-function locations,
-            908 strings with 14559 characters,
-and the built_in function-call counts, 24500 in all, are:
-= -- 1986
-> -- 864
+            937 strings with 15655 characters,
+and the built_in function-call counts, 27517 in all, are:
+= -- 2212
+> -- 1008
 < -- 25
-+ -- 347
-- -- 297
-* -- 2645
-:= -- 3514
-add.period$ -- 132
-call.type$ -- 36
-change.case$ -- 279
-chr.to.int$ -- 36
-cite$ -- 36
-duplicate$ -- 1817
-empty$ -- 1796
-format.name$ -- 412
-if$ -- 4604
++ -- 402
+- -- 348
+* -- 3006
+:= -- 3954
+add.period$ -- 148
+call.type$ -- 40
+change.case$ -- 316
+chr.to.int$ -- 40
+cite$ -- 40
+duplicate$ -- 2031
+empty$ -- 1997
+format.name$ -- 475
+if$ -- 5151
 int.to.chr$ -- 1
 int.to.str$ -- 1
-missing$ -- 341
-newline$ -- 219
-num.names$ -- 144
-pop$ -- 592
+missing$ -- 386
+newline$ -- 243
+num.names$ -- 160
+pop$ -- 661
 preamble$ -- 1
-purify$ -- 242
+purify$ -- 275
 quote$ -- 0
-skip$ -- 571
+skip$ -- 627
 stack$ -- 0
-substring$ -- 1175
-swap$ -- 1316
+substring$ -- 1291
+swap$ -- 1488
 text.length$ -- 5
 text.prefix$ -- 0
 top$ -- 0
-type$ -- 324
+type$ -- 360
 warning$ -- 0
-while$ -- 171
+while$ -- 190
 width$ -- 0
-write$ -- 571
+write$ -- 635
